@@ -1,0 +1,77 @@
+                               STUDENT MARKS MANAGEMENT SYSTEM 
+                                                  USER MANUAL
+*Description:
+                   -This program allows an Admin / Exam instructor to create Student mark Records and a Student to view their marks and 
+                   CGPA after Entering the correct password. Data Is Stored in a textFile named after the Student's last Name.
+
+*Features:
+               -Admin can enter Marks for multiple students.
+               -Each student data is saved in a text file using their last name.
+               -Students login with a password and view their marks and CGPA.
+               -Admins login with a unique password and add student marks.
+              -Admin section has password verification with up to 3 attempts.
+
+*Requirements:
+                       -Windows 10 or Later.
+                       -A C compiler such as GCC( via CodeBlocks, Dev-C++ or VScode). We recommend Dev-C++ because its beginner friendly.
+
+*How to Use:
+                    -Running the Program: The program shall be opened using IDE(Intergrated Development Environment) tools that is DevC++ and Visual Studio Code.
+
+Option 1: Using DevC++
+                                - Open Folder Named Student Marks Mgt System.
+                                -Inside is a subfolder named "Program" click and open it.
+                                 -You will come across different files ,just ignore and search for a file named SMM System and double click it to open.
+                                 -The project file will open in a tool called DevC++ which is already installed on your Computer.
+                                -After Opening, in the top Left is a list of files as follows;
+                                                                -admin.c
+                                                                -admin.h
+                                                                -cgpa.c
+                                                               -main.c
+                                                               -student.c
+          -Click the file with main.c and it will open.
+         -Check the task bar( The top bar) and look for execute> then select compile and run or press F11 on your keyboard
+          -Follow the on screen instructions on the black console window.
+
+Option 2: Using Visual Studio code(Recommended for those with higher IT expertise)
+                                -Install VisualStudio Code
+                                -Install the C/C++ extension from Microsoft.
+                                -Install MinGw and add it to your system PATH so gcc works.
+                                -Open the project folder in VS code.
+                                -Use the Run Code button(Usually green in the top right corner).
+
+*Main menu
+       When the program starts, you'll be asked to choose a mode:
+                           1. Admin
+                           2.Student
+
+*Admin Mode
+             1.Enter Admin/Instructor Password
+             2. Enter Student's name( Should be two names Only i.e MUGISHA EDWIN).
+             3.Create the Student Password of your choice(It should be one word, do  not separate, mix Numbers but Symbols not advised)
+             4.Enter Marks for the each respective subject as will be displayed.( i.e  Enter Marks for ENT: 89).
+             5.A prompt message will appear in case you want to add Marks for more than 1 student. Choose (y) Yes to add and (n) No to exit.
+       
+  The Information will be saved in a file named after the student's last name (i.e. EDWIN.txt).
+
+*Student Mode
+1.Enter your Name ( IN CAPITAL LETTERS ):
+2.Enter your password set by the admin:
+3.If the password matches, the program will display:
+                           ▪Your subjects
+                           ▪Your marks
+                           ▪Your FINAL CGPA
+                           ▪Your degree level (i.e First class, second class, Retake....)
+     
+*Limitations / What the system wont do for you:
+              ▪  Password changing/ updating for both student and Admin will not be supported.
+              ▪ The system wont handle some errors therefore you are advised to close and re-run the program again.
+              ▪	The system won’t show the credit points that is A, B, B+ but rather get the grade points and the Final CGPA  .
+              ▪The student role is to just view hence no feedback is expected from you. Reach out to the Administration for any complaints and the I.T department.  
+
+   
+          
+Author
+Group-B main
+For questions or help, Contact us [GroupB@gmail.com], IT DEPARTMENT
+
